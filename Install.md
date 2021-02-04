@@ -6,15 +6,10 @@
 
 ## **Installation of R package and dependencies**
 
-For testing:
-Install master directly from github using devtools. From the R console, run:
-> devtools::install_github("USEPA/useeior")
-
-For use for reporting results:
 Install a release directly from github using devtools. From the R console, run:
-
-
 where you can replace 'v1.0' with the version you wish to use under [Releases](https://github.com/USEPA/useeior/releases).
+
+> devtools::install_github("USEPA/useeior@v0.1")
 
 This should install all the necessary dependencies for you.
 
