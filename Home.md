@@ -4,3 +4,9 @@
 ## useeior Wiki
 
 See [installation](Install) instructions.
+
+Learn how to [use useeior](Using-useeior) to build and calculate models.
+
+Find information on how to [contribute to useeior](Contributing).
+
+See [People](People) for a list of creators and maintainers of the project.
