@@ -13,8 +13,6 @@ where you can replace 'v1.0' with the version you wish to use under [Releases](h
 
 This should install all the necessary dependencies for you.
 
-Example scripts can be found in [examples](https://github.com/USEPA/useeior/tree/master/examples)
-
 To uninstall, use the command:
 >remove.packages("useeior")
 
