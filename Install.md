@@ -11,7 +11,7 @@ where you can replace 'v1.0' with the version you wish to use under [Releases](h
 
 > devtools::install_github("USEPA/useeior@v0.1")
 
-This should install all the necessary dependencies for you.
+This should install all the necessary dependencies for you. See [Using useeior](https://github.com/USEPA/useeior/wiki/Using-useeior) for information on how to create models.
 
 To uninstall, use the command:
 >remove.packages("useeior")
