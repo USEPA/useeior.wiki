@@ -2,9 +2,9 @@
 Example scripts for building models, calculating results, and exporting model data can be found in [examples](https://github.com/USEPA/useeior/tree/master/examples).
 
 To build a model based on a model specification file use:
-```
-model <- useeior::buildModel('USEEIOv2.0') # USEEIOv2.0 is the name of the model config .yml file
-```
+
+> model <- useeior::buildModel('USEEIOv2.0') # USEEIOv2.0 is the name of the model config .yml file
+
 
 ## Changing Model Parameters
 
