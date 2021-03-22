@@ -1,0 +1,3 @@
+## Purpose 
+
+USEEIO is designed to enable a reproducible, automated approach to disaggregating sectors in EEIO models. This method provides the ability to disaggregate sectors down to 6-digit NAICS granularity instead of relying on BEA sector designations, as well as providing a framework for disaggregation beyond 6-digit NAICS when data is available. It also provides a framework to create a summary level model with specific sectors disaggregated to the detail level, or to disaggregate sectors beyond 6-digit NAICS when data is available. The disaggregation procedure is meant to be iterative; as new public datasets are identified they can be added to the framework for further disaggregation.
