@@ -74,6 +74,6 @@ DemandVectors:
 
 ## Disaggregation
 USEEIO is designed to enable a reproducible, automated approach to disaggregating sectors in EEIO models. Disaggregation specifications are included within the package for selected sectors. When a disaggregation is applied, a single sector is divided into two or more sectors enabling a greater level of detail in the model. Current disaggregation specs include:
-- Disaggregation of [Waste Management and remediation services](https://github.com/WesIngwersen/USEEIO_team/blob/master/documentation/USEEIOv2.0_p2.md) (Detailed model, 562000)
+- Disaggregation of [Waste Management and remediation services](https://github.com/USEPA/useeior/blob/master/inst/extdata/WasteDisaggregation.yml) (Detailed model, 562000)
 
 Further details on disaggregation methods can be found in [Disaggregation of Sectors](https://github.com/USEPA/useeior/wiki/Disaggregation-of-Sectors)
