@@ -1,14 +1,15 @@
-As a R package, useeior provides standard Help pages for all functions. 
+Reviewing an example or reading the Help pages embedded in the package are the best ways to learn how to use useeior.
+As example script covering a basic use for useeior can be found in [examples](https://github.com/USEPA/useeior/tree/master/examples). As a R package, useeior provides standard Help pages for all functions. More [advanced uses](#advanced-uses) include creating a new model by customizing a model configuration file or disaggregated the model.
 
-# Build a USEEIO Model
+# Basic Uses
+
+## Build a USEEIO Model
 
 To build a model based on a model specification file use:
 
 > model <- useeior::buildModel('USEEIOv2.0') # USEEIOv2.0 is the name of the model config .yml file
 
-Example scripts for building models, calculating results, and exporting model data can be found in [examples](https://github.com/USEPA/useeior/tree/master/examples).
-
-# Validate, Calculate, Visualize or  Export a Model
+## Validate, Calculate, Visualize or  Export a Model
 
 Once a model is built, useeior provides a number of functions that take the model object. The following table lists these functions.
 Read more about any of these functions by searching their names using the help menu inside your R editor.
@@ -34,9 +35,9 @@ barplot_fraction_Region | Visualization
 heatmapSectorRanking | Visualization
 plotMatrixCoefficient | Visualization
 
+# Advanced Uses
 
 ## Changing Model Parameters
-
 Model specifications can be modified by adjusting parameters within the appropriate model config file (.yml) located in [inst/extdata/modelspecs](https://github.com/USEPA/useeior/tree/master/inst/extdata/modelspecs). See the details on all fields in the [ModelSpecifications.md](https://github.com/USEPA/useeior/blob/master/format_specs/ModelSpecification.md).
 Static source files for satellite tables and indicators must be stored locally or can be downloaded from a remote source like the EPA Data Commons. See [Data Storage](https://github.com/USEPA/useeior/wiki/Data-Storage) for more details.
 
