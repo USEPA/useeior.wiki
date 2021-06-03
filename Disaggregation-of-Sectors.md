@@ -16,19 +16,11 @@ Four distinct components are required for a complete disaggregation of the Make 
 
 *Default Allocation Values*: The default allocation values assigned to the disaggregated commodities when a specific value is not specified in one of the other components for that specific commodity. To designate a default allocation value, the IndustryCode column must contain the code for the original (aggregate) industry to be disaggregated, while the CommodityCode column must contain the code for each of the newly disaggregated commodities. The sum of the allocation values in this section must equal 1. 
 
-                                                              [Insert Default Allocation Values Figure]
-
 *Commodity Allocation Values*: Allocation values used to distribute the production of the newly disaggregated commodities by industries. To designate a commodity allocation value, the IndustryCode column must contain the code for an industry that does not correspond to the original (aggregate industry) nor to the newly disaggregated industries, while the CommodityCode column must contain the code for one (or more) of the newly disaggregated commodities. The sum of the allocation values by industry must equal 1. 
-
-                                                              [Insert Commodity Allocation Values Figure]
-                                                              
+                                                            
 *Industry Allocation Values*: Allocation values used to distribute the production of commodities by the newly disaggregated industries. To designate an industry allocation value, the IndustryCode column must contain the code for the newly disaggregated industries, while the CommodityCode column must contain a that does not correspond to the original (aggregate) commodity nor the newly disaggregated commodities. The sum of the allocation values by commodity must equal 1.
-
-                                                              [Insert Industry Allocation Values Figure]
-                                                              
+                                                            
 *Intersection Allocation Values*: Allocation values used to distribute the production of the newly disaggregated commodities by the newly disaggregated industries. To designate an intersection allocation value, both the IndustryCode column and CommodityCode column must contain the codes for the newly disaggregated industries and commodities (respectively).  The sum of the all the intersection allocation values by must equal 1.
-
-                                                              [Insert Intersection Allocation Values Figure]
 
 ### Use
 Details on the disaggregation of the use table are found in the file pointed to by the disaggregation configuration parameter `UseFile`. This file must be in [Disaggregated Use table format](https://github.com/USEPA/useeior/blob/master/format_specs/DisaggregationSpecification.md#disaggregated-use-format).
