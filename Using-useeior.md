@@ -1,9 +1,39 @@
-# Using useeior
-Example scripts for building models, calculating results, and exporting model data can be found in [examples](https://github.com/USEPA/useeior/tree/master/examples).
+As a R package, useeior provides standard Help pages for all functions. 
+
+# Build a USEEIO Model
 
 To build a model based on a model specification file use:
 
 > model <- useeior::buildModel('USEEIOv2.0') # USEEIOv2.0 is the name of the model config .yml file
+
+Example scripts for building models, calculating results, and exporting model data can be found in [examples](https://github.com/USEPA/useeior/tree/master/examples).
+
+# Validate, Calculate, Visualize or  Export a Model
+
+Once a model is built, useeior provides a number of functions that take the model object. The following table lists these functions.
+Read more about any of these functions by searching their names using the help menu inside your R editor.
+
+Function Name | General Purpose
+--- | ---
+compareOutputandLeontiefXDemand | Validation
+compareEandLCIResult | Validation
+compareCommodityOutputandDomesticUseplusProductionDemand | Validation
+compareCommodityOutputXMarketShareandIndustryOutputwithCPITransformation | Validation
+writeModelforAPI | Export
+writeModelMatrices | Export
+writeModeltoXLSX | Export
+writeSectorCrosswalkforAPI | Export
+calculateEEIOModel | Result Calculation and Analysis
+calculateFlowContributiontoImpact | Result Calculation and Analysis
+calculateSectorContributiontoImpact | Result Calculation and Analysis
+adjustResultMatrixPrice | Result Calculation and Analysis
+normalizeResultMatrixByTotalImpacts | Result Calculation and Analysis
+heatmapSatelliteTableCoverage | Visualization
+barplotIndicatorScoresbySector | Visualization
+barplot_fraction_Region | Visualization
+heatmapSectorRanking | Visualization
+plotMatrixCoefficient | Visualization
+
 
 ## Changing Model Parameters
 
