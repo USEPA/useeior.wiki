@@ -4,23 +4,11 @@ USEEIO is designed to enable a reproducible, automated approach to disaggregatin
 
 ## Approach
 
-One or more disaggregations are defined within a model configuration file using the parameter `DisaggregationSpecs` and pointing to a disaggregation configuration file (yml). The disaggregation configuration file specifies further details regarding the disaggregation and the source data to use for disaggregation. Example `DisaggregationSpecs: "WasteDisaggregation"`. No further changes are needed to build the model; if this parameter is present, disaggregation is performed at multiple points during model development. This ensures that disaggregated and non-disaggregated models can be built and compared with all other model specifications remaining identical.
+One or more disaggregations are defined within a model configuration file using the parameter `DisaggregationSpecs` and pointing to a disaggregation configuration file (yml), along with supporting MakeFile(csv), UseFile(csv), and EnvFile(csv), in the [inst/extdata/disaggspecs](https://github.com/USEPA/useeior/tree/master/inst/extdata/disaggspecs). The [disaggregation configuration](https://github.com/USEPA/useeior/blob/master/format_specs/DisaggregationSpecification.md) file specifies further details regarding the disaggregation and the source data to use for disaggregation. Example `DisaggregationSpecs: "WasteDisaggregation"`. No further changes are needed to build the model; if this parameter is present, disaggregation is performed at multiple points during model development. This ensures that disaggregated and non-disaggregated models can be built and compared with all other model specifications remaining identical.
 The OriginalSectorCode must be identified within the disaggregation configuration, while disaggregated sector codes (USEEIO_Code) and names (USEEIO_Name) are listed in the file pointed to by the disaggregation configuration parameter `SectorFile`. 
 
 ### Make
-The values for the disaggregation configuration parameter `MakeFile` are specified in a Make_Disaggregation.csv file. The format and components for this file are as follows.
-
-###### Make Disaggregation Format
-
-The data for the Make_Disaggregation.csv file are arranged in four columns:
-
-* IndustryCode: This column represents the industry codes relevant to the disaggregation. Values included in this column can represent the original industry code to be disaggregated; the new industry codes representing disaggregated sectors; or existing industries where an allocation for a newly disaggregated commodity is to be assigned. 
-
-*	CommodityCode: This column represents the commodity codes relevant to the disaggregation. Values included in this column can represent the original commodity code to be disaggregated; the new commodity codes representing disaggregated sectors; or existing commodities where an allocation for a newly disaggregated industry is to be assigned. 
-
-*	PercentMake: This column represents the allocation value for the specific industry/commodity combination specified by the IndustryCode and CommodityCode columns. All values must be between 0 and 1, to represent the percent allocated to the specific industry/commodity combination.
-
-*	Note: This column contains short text strings describing the allocation performed in each row. The text is intended to describe how the allocation value is used in the disaggregation, as described below. 
+The values for the disaggregation configuration parameter `MakeFile` are specified in a Make_Disaggregation file which follows the [Disaggregated Make table format](https://github.com/USEPA/useeior/blob/master/format_specs/DisaggregationSpecification.md#disaggregated-make-format)
 
 ###### Make Disaggregation Components
 
@@ -43,7 +31,7 @@ Four distinct components are required for a complete disaggregation of the Make 
                                                               [Insert Intersection Allocation Values Figure]
 
 ### Use
-Details on the disaggregation of the use table are found in the file pointed to by the disaggregation configuration parameter `UseFile`.
+Details on the disaggregation of the use table are found in the file pointed to by the disaggregation configuration parameter `UseFile`. This file must be in [Disaggregated Use table format](https://github.com/USEPA/useeior/blob/master/format_specs/DisaggregationSpecification.md#disaggregated-use-format).
 
 ### Satellite
-Details on the disaggregation of satellite tables are found in the file pointed to by the disaggregation configuration parameter `EnvFile`.
+Details on the disaggregation of satellite tables are found in the file pointed to by the disaggregation configuration parameter `EnvFile`. This file must be in [Disaggregated Satellite table format](https://github.com/USEPA/useeior/blob/master/format_specs/DisaggregationSpecification.md#disaggregated-satellite-table-format)
