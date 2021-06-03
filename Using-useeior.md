@@ -1,5 +1,5 @@
 Reviewing an example or reading the Help pages embedded in the package are the best ways to learn how to use useeior.
-As example script covering a basic use for useeior can be found in [examples](https://github.com/USEPA/useeior/tree/master/examples). As a R package, useeior provides standard Help pages for all functions. More [advanced uses](#advanced-uses) include creating a new model by customizing a model configuration file or disaggregated the model.
+An example script covering a basic use for useeior can be found in [examples](https://github.com/USEPA/useeior/tree/master/examples). As a R package, useeior provides standard Help pages for all functions. More [advanced uses](#advanced-uses) include creating a new model by customizing a model configuration file or disaggregated the model.
 
 # Basic Uses
 
