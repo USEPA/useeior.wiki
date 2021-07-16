@@ -5,7 +5,7 @@
 
 See [installation](Install) instructions.
 
-Learn how to [use useeior](Using-useeior) to build and calculate models.
+Learn built-in [data and metadata](Data-Storage) and how to [use useeior](Using-useeior) to build and calculate models.
 
 Find information on how to [contribute to useeior](Contribution-Guidelines).
 
