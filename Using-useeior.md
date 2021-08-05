@@ -3,6 +3,12 @@ An example script covering a basic use for useeior can be found in [examples](ht
 
 # Basic Uses
 
+## See Available Models
+
+To see all models with existing specification files that can be built using useeior
+
+> useeior::seeAvailableModels()
+
 ## Build a USEEIO Model
 
 To build a model based on a model specification file use:
