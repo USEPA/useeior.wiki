@@ -3,17 +3,21 @@ An example script covering a basic use for useeior can be found in [examples](ht
 
 # Basic Uses
 
+To use useeior, attach the library
+
+>library(useeior)
+
 ## See Available Models
 
 To see all models with existing specification files that can be built using useeior
 
-> useeior::seeAvailableModels()
+> seeAvailableModels()
 
 ## Build a USEEIO Model
 
 To build a model based on a model specification file use:
 
-> model <- useeior::buildModel('USEEIOv2.0') # USEEIOv2.0 is the name of the model config .yml file
+> model <- buildModel('USEEIOv2.0') # USEEIOv2.0 is the name of the model config .yml file
 
 ## Validate, Calculate, Visualize or  Export a Model
 
