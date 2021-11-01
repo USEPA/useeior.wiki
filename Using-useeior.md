@@ -5,19 +5,21 @@ An example script covering a basic use for useeior can be found in [examples](ht
 
 To use useeior, attach the library
 
->library(useeior)
+> library(useeior)
 
 ## See Available Models
 
-To see all models with existing specification files that can be built using useeior
+To see all models with existing config files that can be built using useeior
 
 > seeAvailableModels()
 
 ## Build a USEEIO Model
 
-To build a model based on a model specification file use:
+To build a model available in useeior, use:
 
 > model <- buildModel('USEEIOv2.0') # USEEIOv2.0 is the name of the model config .yml file
+
+To build a customized model, refer to [advanced uses](#advanced-uses).
 
 ## Validate, Calculate, Visualize or  Export a Model
 
@@ -56,3 +58,13 @@ USEEIO is designed to enable a reproducible, automated approach to disaggregatin
 - Disaggregation of [Waste Management and remediation services](https://github.com/USEPA/useeior/blob/master/inst/extdata/disaggspecs/WasteDisaggregationDetail.yml) (Detailed model, 562000)
 
 Further details on disaggregation methods can be found in [Disaggregation of Sectors](https://github.com/USEPA/useeior/wiki/Disaggregation-of-Sectors)
+
+## Building Customized Models
+To build a customized model, a model config file (.yml) and related aggregation/disaggregation config file (.yml) as well as data files must be prepared following the format of config files (.yml) and data files (.csv) located in [inst/extdata/modelspecs](https://github.com/USEPA/useeior/tree/master/inst/extdata/modelspecs), [inst/extdata/aggspecs](https://github.com/USEPA/useeior/tree/master/inst/extdata/aggspecs), and [inst/extdata/disaggspecs](https://github.com/USEPA/useeior/tree/master/inst/extdata/disaggspecs).
+
+Once all the files are properly created and stored in the same folder, build the customized model use:
+
+> model <- buildModel(modelname, configpaths)
+
+where `modelname` is the name of the model config .yml file, and `configpaths` is a string vector of config file paths.
+
