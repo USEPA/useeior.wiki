@@ -66,5 +66,21 @@ Once all the files are properly created and stored in the same folder, build the
 
 > model <- buildModel(modelname, configpaths)
 
-where `modelname` is the name of the model config .yml file, and `configpaths` is a string vector of config file paths.
+where `modelname` is the name of the model config .yml file, and `configpaths` is a string vector of config and data file paths, for example:
+```
+configpaths <- file.path(customized_dir, # replace this with your desired directory
+                         c("USEEIOv2.1.yml",
+                           "ElectricityDisaggregation_Env.csv",
+                           "ElectricityDisaggregation_Sectors.csv",
+                           "ElectricityDisaggregationDetail_Use.csv",
+                           "ElectricityDisaggregationDetail_Make.csv",
+                           "ElectricityDisaggregationDetail.yml",
+                           "ElectricityAggregationDetail.yml",
+                           "WasteDisaggregation_Sectors.csv",
+                           "WasteDisaggregation_Env.csv",
+                           "WasteDisaggregationDetail_Use.csv",
+                           "WasteDisaggregationDetail_Make.csv",
+                           "WasteDisaggregationDetail.yml"))
+
+```
 
