@@ -1,29 +1,12 @@
 Reviewing an example or reading the Help pages embedded in the package are the best ways to learn how to use useeior.
 An example script covering a basic use for useeior can be found in [examples](https://github.com/USEPA/useeior/tree/master/examples).
 As an R package, useeior provides standard `Help` pages for all functions.
+
+Basic usage of useeior is demonstrated in [README](https://github.com/USEPA/useeior/tree/master#readme).
+Additional functions that [calculate, validate, export, visualize model](#calculate-validate-export-visualize-model) are available for assisting further applications.
 More [advanced uses](#advanced-uses) include creating a new model by customizing a model configuration file or disaggregating the model.
 
-# Basic Uses
-
-To use useeior, attach the library
-
-> library(useeior)
-
-## See Available Models
-
-To see all models with existing config files that can be built using useeior
-
-> seeAvailableModels()
-
-## Build a USEEIO Model
-
-To build a model available in useeior, use:
-
-> model <- buildModel('USEEIOv2.0') # USEEIOv2.0 is the name of the model config .yml file
-
-To build a customized model, refer to [advanced uses](#advanced-uses).
-
-## Calculate, Validate, Export, Visualize Model
+# Calculate, Validate, Export, Visualize Model
 
 Once a model is built, useeior provides a number of functions that take the model object. The following table lists these functions.
 Read more about any of these functions by searching their names using the help menu inside your R editor.
@@ -70,11 +53,11 @@ Once all the files are properly created and stored in the same folder, build the
 
 where `modelname` is the name of the model config .yml file, and `configpaths` is a string vector of config file paths, for example:
 ```
-configpaths <- file.path(customized_dir, # replace this with your desired directory
+configpaths <- file.path(user-specified-dir, # replace this with your desired directory
                          c("USEEIOv2.1.yml",
                            "ElectricityDisaggregationDetail.yml",
                            "ElectricityAggregationDetail.yml",
                            "WasteDisaggregationDetail.yml"))
 
 ```
-Note that `customized_dir` should be replaced by actual folder directory.
+Note that `user-specified-dir` should be replaced by actual folder directory.
