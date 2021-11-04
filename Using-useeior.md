@@ -1,5 +1,7 @@
 Reviewing an example or reading the Help pages embedded in the package are the best ways to learn how to use useeior.
-An example script covering a basic use for useeior can be found in [examples](https://github.com/USEPA/useeior/tree/master/examples). As a R package, useeior provides standard Help pages for all functions. More [advanced uses](#advanced-uses) include creating a new model by customizing a model configuration file or disaggregated the model.
+An example script covering a basic use for useeior can be found in [examples](https://github.com/USEPA/useeior/tree/master/examples).
+As an R package, useeior provides standard `Help` pages for all functions.
+More [advanced uses](#advanced-uses) include creating a new model by customizing a model configuration file or disaggregating the model.
 
 # Basic Uses
 
@@ -21,13 +23,18 @@ To build a model available in useeior, use:
 
 To build a customized model, refer to [advanced uses](#advanced-uses).
 
-## Validate, Calculate, Visualize or  Export a Model
+## Calculate, Validate, Export, Visualize Model
 
 Once a model is built, useeior provides a number of functions that take the model object. The following table lists these functions.
 Read more about any of these functions by searching their names using the help menu inside your R editor.
 
 Function Name | General Purpose
 --- | ---
+calculateEEIOModel | Result Calculation and Analysis
+calculateFlowContributiontoImpact | Result Calculation and Analysis
+calculateSectorContributiontoImpact | Result Calculation and Analysis
+adjustResultMatrixPrice | Result Calculation and Analysis
+normalizeResultMatrixByTotalImpacts | Result Calculation and Analysis
 compareOutputandLeontiefXDemand | Validation
 compareEandLCIResult | Validation
 compareCommodityOutputandDomesticUseplusProductionDemand | Validation
@@ -36,11 +43,6 @@ writeModelforAPI | Export
 writeModelMatrices | Export
 writeModeltoXLSX | Export
 writeSectorCrosswalkforAPI | Export
-calculateEEIOModel | Result Calculation and Analysis
-calculateFlowContributiontoImpact | Result Calculation and Analysis
-calculateSectorContributiontoImpact | Result Calculation and Analysis
-adjustResultMatrixPrice | Result Calculation and Analysis
-normalizeResultMatrixByTotalImpacts | Result Calculation and Analysis
 heatmapSatelliteTableCoverage | Visualization
 barplotIndicatorScoresbySector | Visualization
 barplot_fraction_Region | Visualization
