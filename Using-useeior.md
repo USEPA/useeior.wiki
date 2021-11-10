@@ -61,3 +61,31 @@ configpaths <- file.path(user-specified-dir, # replace this with your desired di
 
 ```
 Note that `user-specified-dir` should be replaced by actual folder directory.
+
+
+## Custom Demand Vectors
+Custom demand vectors can be used for calculating results beyond those [included by default](https://github.com/USEPA/useeior/blob/master/R/DemandFunctions.R#L3-L9) in the `DemandVectorFunctionRegistry`. These vectors can be created in code:
+```
+y <- setNames(c(245000, 140000), c("1111A0/US", "211000/US"))
+y <- formatDemandVector(y, model$L)
+```
+Or by pointing to a csv file:
+```
+file_path <- 'path-to-file/demand.csv'
+y <- extractAndFormatDemandVector(file_path, "MyDemand", model)
+```
+
+where the csv file takes the following format:
+
+| Code | MyDemand |
+| ---- | ----- |
+| 1111A0/US | 245000 |
+| 211000/US | 140000 |
+
+The demand vector `y` can now be used in other calculation functions:
+```
+impact_result <- calculateConsumptionContributiontoImpact(y, model, "Greenhouse Gases")
+result <- calculateEEIOModel(model, perspective = "DIRECT", demand = y)
+```
+
+
