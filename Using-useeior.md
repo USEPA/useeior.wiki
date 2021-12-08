@@ -27,7 +27,7 @@ compareCommodityOutputXMarketShareandIndustryOutputwithCPITransformation | Valid
 writeModelforAPI | Export
 writeModelMatrices | Export
 writeModeltoXLSX | Export
-writeSectorCrosswalkforAPI | Export
+writeSectorCrosswalk | Export
 heatmapSatelliteTableCoverage | Visualization
 barplotIndicatorScoresbySector | Visualization
 barplot_fraction_Region | Visualization
