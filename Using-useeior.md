@@ -30,7 +30,7 @@ writeModeltoXLSX | Export
 writeSectorCrosswalk | Export
 heatmapSatelliteTableCoverage | Visualization
 barplotIndicatorScoresbySector | Visualization
-barplot_fraction_Region | Visualization
+barplotFloworImpactFractionbyRegion | Visualization
 heatmapSectorRanking | Visualization
 plotMatrixCoefficient | Visualization
 
