@@ -13,10 +13,12 @@ Read more about any of these functions by searching their names using the help m
 
 Function Name | General Purpose
 --- | ---
+adjustResultMatrixPrice | Result Calculation and Analysis
 calculateEEIOModel | Result Calculation and Analysis
 calculateFlowContributiontoImpact | Result Calculation and Analysis
 calculateSectorContributiontoImpact | Result Calculation and Analysis
-adjustResultMatrixPrice | Result Calculation and Analysis
+calculateConsumptionContributiontoImpact | Result Calculation and Analysis
+calculateMarginSectorImpacts | Result Calculation and Analysis
 normalizeResultMatrixByTotalImpacts | Result Calculation and Analysis
 compareOutputandLeontiefXDemand | Validation
 compareEandLCIResult | Validation
