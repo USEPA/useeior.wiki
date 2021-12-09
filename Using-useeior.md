@@ -24,6 +24,7 @@ compareOutputandLeontiefXDemand | Validation
 compareEandLCIResult | Validation
 compareCommodityOutputandDomesticUseplusProductionDemand | Validation
 compareCommodityOutputXMarketShareandIndustryOutputwithCPITransformation | Validation
+generateModelIdentifier | Export
 writeModelforAPI | Export
 writeModelMatrices | Export
 writeModeltoXLSX | Export
