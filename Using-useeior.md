@@ -19,6 +19,8 @@ calculateFlowContributiontoImpact | Result Calculation and Analysis
 calculateSectorContributiontoImpact | Result Calculation and Analysis
 calculateConsumptionContributiontoImpact | Result Calculation and Analysis
 calculateMarginSectorImpacts | Result Calculation and Analysis
+aggregateResultMatrix | Result Calculation and Analysis
+aggregateResultMatrixbyRow | Result Calculation and Analysis
 normalizeResultMatrixByTotalImpacts | Result Calculation and Analysis
 compareOutputandLeontiefXDemand | Validation
 compareEandLCIResult | Validation
@@ -34,6 +36,7 @@ barplotIndicatorScoresbySector | Visualization
 barplotFloworImpactFractionbyRegion | Visualization
 heatmapSectorRanking | Visualization
 plotMatrixCoefficient | Visualization
+compareFlowTotals | Comparison
 
 # Advanced Uses
 
