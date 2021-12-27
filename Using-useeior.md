@@ -17,7 +17,7 @@ adjustResultMatrixPrice | Result Calculation and Analysis
 calculateEEIOModel | Result Calculation and Analysis
 calculateFlowContributiontoImpact | Result Calculation and Analysis
 calculateSectorContributiontoImpact | Result Calculation and Analysis
-calculateConsumptionContributiontoImpact | Result Calculation and Analysis
+calculateSectorPurchasedbySectorSourcedImpact | Result Calculation and Analysis
 calculateMarginSectorImpacts | Result Calculation and Analysis
 aggregateResultMatrix | Result Calculation and Analysis
 aggregateResultMatrixbyRow | Result Calculation and Analysis
