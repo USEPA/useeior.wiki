@@ -30,7 +30,6 @@ generateModelIdentifier | Export
 writeModelforAPI | Export
 writeModelMatrices | Export
 writeModeltoXLSX | Export
-writeSectorCrosswalk | Export
 heatmapSatelliteTableCoverage | Visualization
 barplotIndicatorScoresbySector | Visualization
 barplotFloworImpactFractionbyRegion | Visualization
