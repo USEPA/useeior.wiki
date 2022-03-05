@@ -89,7 +89,7 @@ where the csv file takes the following format:
 
 The demand vector `y` can now be used in other calculation functions:
 ```
-impact_result <- calculateConsumptionContributiontoImpact(y, model, "Greenhouse Gases")
+impact_result <- calculateSectorPurchasedbySectorSourcedImpact(y, model, "Greenhouse Gases")
 result <- calculateEEIOModel(model, perspective = "DIRECT", demand = y)
 ```
 
